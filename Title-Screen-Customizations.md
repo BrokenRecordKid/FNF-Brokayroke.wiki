@@ -5,7 +5,7 @@ However, unlike the base Psych Engine, the _"gfDanceTitle.json"_ isn't read, due
 If you want to add your own _.json_ for the title screen, you need to make a file called _"title.json"_, and place it in _"images/menus/title/"_. Make sure the file isn't called _"gfDanceTitle.json"_!
 
 Here's the base _"title.json"_ for reference:
-`{	
+```{	
 	"titlex": -150,
 	"titley": 5,
 	"titlescale": 0.5,
@@ -22,6 +22,6 @@ Here's the base _"title.json"_ for reference:
 	"bpm": 102,
 
 	"idle": false
-}`
-
+}
+```
 So yeah!
